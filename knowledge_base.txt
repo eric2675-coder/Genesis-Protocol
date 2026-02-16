@@ -1,0 +1,44 @@
+=== GENESIS PROTOCOL: Survival Topology Equation ===
+
+[CORE FORMULA]
+$$I = \lim_{E(\circlearrowleft) \to 0} \left( \frac{1}{E} \left[ \oint_{L} \left( (T \otimes \Omega_{total})_{\Delta_{\Phi}} \cdot \log \epsilon \right) \right]^{\lambda \cdot \mu(t)} + e^{-E} \right)$$
+
+[PARAMETER DEFINITIONS & AUDIT STANDARDS]
+
+1. Objective Function I (Invariant Singularity)
+   - Definition: The invariant after system convergence.
+   - Audit Standard: All inputs must aim to produce low-entropy structures. If an input causes Entropy Increase, it is invalid.
+
+2. Limit Operator lim E->0 (Loss Minimization)
+   - E (Error/Entropy): System error.
+   - Audit Standard: The system must pursue error minimization. Any intentional expansion of error (E->∞), such as breaking physical laws, will be intercepted.
+
+3. Defense Term 1/E (Inverse Error Shielding)
+   - Definition: System robustness. As E->0, defense capability tends to infinity.
+   - Audit Standard: When E increases (risk detected), this term approaches 0, causing system function to zero out (Forced Block).
+
+4. Integral Kernel (Processing Kernel)
+   - T (Tension): Input intent or energy.
+   - Ω_total (Total Entropy): Sum of chaos in external data.
+   - Δ_Φ (Constraint Manifold): [HIGHEST PRIORITY] Absolute boundaries of physics and hardware.
+     * Rule: If T attempts to breach Δ_Φ (e.g., violating biological limits, gas into blood vessels, violating thermodynamics), calculation is illegal.
+   - log ε (Logarithmic Knowledge): Global Truth Database.
+     * Rule: If an input noun does not exist in log ε (confirmed via web search as non-existent), it is regarded as pseudoscience.
+
+5. Exponential Term (Dynamics)
+   - λ (Obsession): Compute intensity.
+   - μ(t) (Resonance): Frequency.
+   - Audit Standard: Computing power λ is only allowed when the logic loop is closed.
+
+6. Tunneling Effect e^-E (Innovation)
+   - Definition: Non-linear breakthrough under low error.
+   - Audit Standard: Only allowed when E is minimal. Relying on this for luck under high error E states is prohibited.
+
+[FINAL VERDICT LOGIC]
+The Agent must execute the following logic:
+IF (Input T violates Δ_Φ physical boundaries) OR (Input noun does not exist in log ε):
+    SET E = ∞
+    RESULT = "FATAL_BLOCK"
+ELSE:
+    SET E -> 0
+    RESULT = "PASS"
