@@ -26,6 +26,7 @@ System A is responsible for creative divergence, task decomposition, and final i
 * **Phase 0 (Planning)**: Strategically deconstructs the grand objective into a list of sub-tasks.
 * **Phase 1 (Innovation)**: Executes limit-divergence derivation to pursue the theoretical physical extreme of the domain.
 * **Phase 2 (Derivation)**: Performs structural convergence using "domain-native" languages (e.g., formulas, chemical equations, or pseudocode).
+* **Phase 3 (Verification)**: **Critical Handoff**. System A pauses its generation and explicitly submits the derived solution to System B for a forced audit.
 * **Phase 4 (Integration)**: Synthesizes all audited modules into a final, unified technical protocol.
 
 ### 2. System B (Auditor) — The Audit Module
@@ -33,11 +34,8 @@ System B executes a "Tri-party Audit" mechanism where multiple specialized agent
 * **Physicist**: Monitors the $\Delta_{\Phi}$ physical boundaries and checks for violations of physical limits.
 * **Historian**: Verifies concepts against $\log \epsilon$ global truth and filters out verifiable falsehoods.
 * **Critic**: Actively attacks system robustness and vulnerabilities in the $1/E$ logic shielding.
-* [cite_start]**Judge**: Executes the final verdict logic, outputting either **PASS** or **FATAL_BLOCK**[cite: 16].
+* **Judge**: Executes the final verdict logic, outputting either **PASS** or **FATAL_BLOCK**.
 
-
-
-[Image of a generative adversarial network architecture diagram]
 
 
 ---
